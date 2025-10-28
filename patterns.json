@@ -1,0 +1,18 @@
+[
+  {
+    "name": "UserLogin",
+    "start_pattern": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}) INFO User login initiated for user: (\\w+)",
+    "end_pattern": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2},\\d{3}) INFO User login completed for user: (\\w+)",
+    "id_group": 2,
+    "timestamp_group": 1,
+    "timestamp_format": "%Y-%m-%d %H:%M:%S,%f"
+  },
+  {
+    "name": "DatabaseQuery",
+    "start_pattern": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}) DEBUG Executing query: (.*)",
+    "end_pattern": "(\\d{4}-\\d{2}-\\d{2} \\d{2}:\\d{2}:\\d{2}) DEBUG Query executed in \\d+ms for query: (.*)",
+    "id_group": 2,
+    "timestamp_group": 1,
+    "timestamp_format": "%Y-%m-%d %H:%M:%S"
+  }
+]
